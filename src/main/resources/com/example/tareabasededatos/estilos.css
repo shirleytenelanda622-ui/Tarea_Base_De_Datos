@@ -1,0 +1,32 @@
+.boton {
+    -fx-background-color: #E779FF;
+    -fx-cursor: hand;
+}
+.boton:hover{
+    -fx-background-color: #B000D7;
+    -fx-text-fill: white;
+}
+.boton1{
+    -fx-background-color: #FDF48B;
+    -fx-cursor: hand;
+}
+.boton1:hover{
+    -fx-background-color: #CEBD03;
+    -fx-text-fill: white;
+}
+.boton2{
+    -fx-background-color: #D9DCE2;
+    -fx-cursor: hand;
+}
+.boton2:hover{
+    -fx-background-color: #5B6578;
+    -fx-text-fill: white;
+}
+.boton3{
+    -fx-background-color: #B5E1FD;
+    -fx-cursor: hand;
+}
+.boton3:hover{
+    -fx-background-color: #067EC9;
+    -fx-text-fill: white;
+}
